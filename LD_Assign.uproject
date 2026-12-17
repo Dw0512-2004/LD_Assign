@@ -16,10 +16,6 @@
 			"Enabled": true
 		},
 		{
-			"Name": "TextureToPBR",
-			"Enabled": true
-		},
-		{
 			"Name": "MovieRenderPipeline",
 			"Enabled": true
 		}
